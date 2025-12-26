@@ -48,6 +48,7 @@ Thumbs.db
 
 # Database Files
 *.sql
+!siseleb_database.sql
 *.sqlite
 *.db
 
