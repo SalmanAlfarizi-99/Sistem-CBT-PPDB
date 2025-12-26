@@ -1,0 +1,43 @@
+.waktu{
+	margin: 5px;
+	padding: 5px;
+	border: 3px solid #333;
+	border-radius: 3px;
+	font-size: 3rem;
+	font-weight: bold;
+	display: flex;
+	justify-content: center;
+}
+
+.box-ujian{
+	padding: 2rem;
+}
+
+.box-ujian .row .radio span p:first-child {
+    display: inherit;
+}
+
+.img-ujian{
+	margin-bottom: 15px;
+}
+
+.ujian-sls{
+	font-size: 20rem;
+	margin: 0;
+}
+.ujian-sls2{
+	margin-top: 0;
+}
+
+.bf-tengah{
+	display: flex;
+	justify-content: center;
+}
+.bf-kanan{
+	display: flex;
+	justify-content: flex-end;
+}
+.bf-kiri{
+	display: flex;
+	justify-content: flex-start;
+}
